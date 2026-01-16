@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel News | Travescape</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="news.css">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>">
+  <script type="module" src="../js/auth-handler.js"></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar scrolled" id="navbar">
+    <a href="/" class="logo">
+      <div class="logo-icon">
+        <i class="ri-sparkle-fill" style="color: white; font-size: 1.2rem;"></i>
+      </div>
+      <div class="logo-text">Trav<span>escape</span></div>
+    </a>
+
+    <div class="nav-links">
+      <a href="/" class="nav-link"><i class="ri-home-5-line"></i> Home</a>
+      <a href="/explore/" class="nav-link"><i class="ri-compass-3-line"></i> Explore</a>
+      <a href="/chat/" class="nav-link"><i class="ri-message-3-line"></i> AI Planner</a>
+      <a href="/news/" class="nav-link active"><i class="ri-newspaper-line"></i> News</a>
+    </div>
+
+    <div class="nav-auth">
+      <div id="auth-buttons">
+        <a href="/account/login/" class="btn-ghost">Sign In</a>
+        <a href="/account/signup/" class="btn-primary">Get Started</a>
+      </div>
+      <div id="user-menu">
+        <a href="/account/profile/" class="user-btn">
+          <div class="user-avatar">
+            <img id="user-avatar" src="" alt="" style="display: none;">
+            <i class="ri-user-3-fill" style="color: #0a1628;"></i>
+          </div>
+          <span id="user-name">User</span>
+        </a>
+        <button class="logout-btn" id="logout-btn" title="Sign Out">
+          <i class="ri-logout-box-r-line"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- News Header -->
+  <section class="news-header">
+    <span class="section-tag">Travel News & Guides</span>
+    <h1>Stay Informed, Travel Better</h1>
+    <p>The latest travel news, tips, and inspiration from around the world</p>
+  </section>
+
+  <!-- Featured Article -->
+  <section class="featured-section">
+    <article class="featured-article">
+      <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1200&auto=format&fit=crop" alt="Featured">
+      <div class="featured-overlay"></div>
+      <div class="featured-content">
+        <span class="article-category">Featured</span>
+        <h2>2025's Most Anticipated Travel Destinations</h2>
+        <p>From hidden gems to reimagined classics, discover where seasoned travelers are heading this year.</p>
+        <div class="article-meta">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100" alt="Author">
+          <div>
+            <span class="author-name">Sarah Mitchell</span>
+            <span class="article-date">January 15, 2025 • 8 min read</span>
+          </div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- News Grid -->
+  <section class="news-section">
+    <div class="news-grid">
+      <article class="news-card">
+        <div class="news-image">
+          <img src="https://images.unsplash.com/photo-1530521954074-e64f6810b32d?w=600&auto=format&fit=crop" alt="Travel">
+          <span class="article-category">Tips</span>
+        </div>
+        <div class="news-content">
+          <h3>10 Essential Packing Hacks for Long-Term Travel</h3>
+          <p>Master the art of packing light without sacrificing comfort or style on extended adventures.</p>
+          <div class="article-meta">
+            <span class="article-date">Jan 12, 2025 • 5 min read</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <div class="news-image">
+          <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=600&auto=format&fit=crop" alt="Budget">
+          <span class="article-category">Budget</span>
+        </div>
+        <div class="news-content">
+          <h3>How to Travel Europe on $50 a Day</h3>
+          <p>A comprehensive guide to experiencing the best of Europe without breaking the bank.</p>
+          <div class="article-meta">
+            <span class="article-date">Jan 10, 2025 • 7 min read</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <div class="news-image">
+          <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=600&auto=format&fit=crop" alt="Luxury">
+          <span class="article-category">Luxury</span>
+        </div>
+        <div class="news-content">
+          <h3>World's Most Exclusive New Resort Openings</h3>
+          <p>From private islands to mountain retreats, these new properties redefine luxury travel.</p>
+          <div class="article-meta">
+            <span class="article-date">Jan 8, 2025 • 6 min read</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <div class="news-image">
+          <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=600&auto=format&fit=crop" alt="Beach">
+          <span class="article-category">Destinations</span>
+        </div>
+        <div class="news-content">
+          <h3>Hidden Beach Paradises You've Never Heard Of</h3>
+          <p>Escape the crowds and discover these secluded coastal treasures around the world.</p>
+          <div class="article-meta">
+            <span class="article-date">Jan 5, 2025 • 4 min read</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <div class="news-image">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600&auto=format&fit=crop" alt="Adventure">
+          <span class="article-category">Adventure</span>
+        </div>
+        <div class="news-content">
+          <h3>Ultimate Guide to Trekking in Nepal</h3>
+          <p>Everything you need to know before embarking on the adventure of a lifetime.</p>
+          <div class="article-meta">
+            <span class="article-date">Jan 3, 2025 • 10 min read</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <div class="news-image">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&auto=format&fit=crop" alt="Food">
+          <span class="article-category">Food</span>
+        </div>
+        <div class="news-content">
+          <h3>Culinary Journeys: Best Food Cities in Asia</h3>
+          <p>From street food to fine dining, explore Asia's most delicious destinations.</p>
+          <div class="article-meta">
+            <span class="article-date">Jan 1, 2025 • 6 min read</span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="load-more">
+      <button class="btn-primary">
+        Load More Articles
+        <i class="ri-arrow-down-line"></i>
+      </button>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter-section">
+    <div class="newsletter-card">
+      <div class="newsletter-content">
+        <i class="ri-mail-send-line"></i>
+        <h2>Get Travel Inspiration Weekly</h2>
+        <p>Subscribe to our newsletter for exclusive deals, destination guides, and travel tips.</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="Enter your email address">
+          <button class="btn-primary">Subscribe</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <a href="/" class="logo">
+          <div class="logo-icon">
+            <i class="ri-sparkle-fill" style="color: white; font-size: 1.2rem;"></i>
+          </div>
+          <div class="logo-text">Trav<span>escape</span></div>
+        </a>
+        <p>Discover extraordinary destinations and create unforgettable memories.</p>
+        <div class="social-links">
+          <a href="#" class="social-link"><i class="ri-instagram-line"></i></a>
+          <a href="#" class="social-link"><i class="ri-twitter-x-line"></i></a>
+          <a href="#" class="social-link"><i class="ri-facebook-fill"></i></a>
+          <a href="#" class="social-link"><i class="ri-youtube-line"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="/explore/">Destinations</a></li>
+          <li><a href="/explore/">Travel Guides</a></li>
+          <li><a href="/explore/">Hidden Gems</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="/">About Us</a></li>
+          <li><a href="/news/">Blog</a></li>
+          <li><a href="/">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="/">Help Center</a></li>
+          <li><a href="/">Privacy</a></li>
+          <li><a href="/">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Travescape. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
